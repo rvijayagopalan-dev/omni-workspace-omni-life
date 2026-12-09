@@ -131,6 +131,13 @@ export default function DashboardPage() {
           ))}
         </div>
 
+        {/* Workspace learning entry */}
+        <a href="/workspace" className="group rounded-2xl border border-indigo-100 bg-white p-6 shadow-sm transition hover:border-indigo-300 hover:shadow-md">
+          <div className="flex items-center justify-between"><span className="text-xs font-semibold uppercase tracking-widest text-indigo-600">Workspace</span><span className="text-sm font-medium text-indigo-700">Open →</span></div>
+          <h3 className="mt-2 text-lg font-bold text-gray-900">Learn and build</h3>
+          <p className="mt-1 text-sm text-gray-500">Explore structured learning paths, including the new Forward Deployed Engineering (FDE) hub.</p>
+        </a>
+
         {/* Quick sections */}
         <div className="grid sm:grid-cols-2 gap-6">
           <Section title="Today's Tasks" items={["Review project brief", "Morning run", "Read 20 pages"]} />
